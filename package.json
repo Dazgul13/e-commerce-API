@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@codegenie/serverless-express": "^4.17.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.2"
+  },
+  "name": "capstone2",
+  "version": "1.0.0",
+  "description": "Application Name: Demo-App\r ---",
+  "type": "commonjs",
+  "main": "lambda.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@ec2-54-147-90-61.compute-1.amazonaws.com:B571/csp2-b571-camacho-espinosa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
