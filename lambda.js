@@ -1,4 +1,4 @@
 const serverless = require('@codegenie/serverless-express');
-const app = require('./index');
+const { app } = require('./index');
 
 exports.handler = serverless(app);

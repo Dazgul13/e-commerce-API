@@ -19,7 +19,8 @@ app.use(express.json());
 
 const corsOptions = {
     // allow requests from this origin (client's URL)
-    origin: "*",
+    // In production, set CLIENT_URL env var to your Vercel frontend URL
+    origin: process.env.CLIENT_URL || "*",
     // Allows credentials (e.g. cookies, authorization)
     credentials: true,
     // Provides a status code to use for successful OPTIONS requests
@@ -43,9 +44,9 @@ app.use("/products", productRoutes);
 app.use('/cart', cartRoutes);
 app.use('/orders', orderRoutes);
 
-//Please uncomment this to run in postman
-// if(require.main === module){
-//     app.listen(process.env.PORT || 3000, () => console.log(`Server running at port ${process.env.PORT || 3000}`));
-// }
+// Start server when run directly (Render deployment)
+if (require.main === module) {
+    app.listen(process.env.PORT || 4000, () => console.log(`Server running at port ${process.env.PORT || 4000}`));
+}
 
 module.exports = { app, mongoose };

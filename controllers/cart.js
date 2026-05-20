@@ -2,7 +2,7 @@ const Cart = require('../models/Cart');
 const Product = require('../models/Product')
 const bcrypt = require('bcrypt');
 const auth = require('../auth');
-const { errorHandler } = require('../auth');
+const { errorHandler } = require('../errorHandler');
 
 
 // Helper to calculate totalPrice from cartItems

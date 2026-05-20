@@ -1,6 +1,6 @@
 const Order = require('../models/Order');
 const Cart = require('../models/Cart');
-const { errorHandler } = require('../auth');
+const { errorHandler } = require('../errorHandler');
 
 // ==========================
 // Create Order (Checkout)

@@ -18,6 +18,10 @@ const productSchema = new mongoose.Schema({
     type: Boolean,
     default: true
   },
+  image: {
+    type: String,
+    default: ""
+  },
   createdOn: {
     type: Date,
     default: new Date()

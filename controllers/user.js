@@ -2,8 +2,8 @@
 const User = require('../models/User'); // Assuming you have a User model
 const bcrypt = require('bcrypt');
 const auth = require('../auth'); // Assuming you have an auth module for creating tokens
-// Import the error handler copied from discussion
-const {errorHandler} = auth;
+// Import the error handler
+const { errorHandler } = require('../errorHandler');
 /*
 Function: User Registration
 Endpoint: /users/register
